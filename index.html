@@ -365,6 +365,41 @@
     }
     .author-name { font-weight: 600; color: var(--white); font-size: 0.93rem; }
     .stars { color: #f1c40f; font-size: 0.82rem; letter-spacing: 2px; }
+
+    /* === WHY CHOOSE US === */
+    #why { background: var(--white); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .why-card {
+      text-align: center;
+      padding: 40px 24px;
+      border-radius: 10px;
+      background: var(--bg);
+      transition: box-shadow 0.2s;
+    }
+    .why-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.08); }
+    .why-icon {
+      width: 62px; height: 62px;
+      background: var(--red);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 20px;
+      color: var(--white);
+    }
+    .why-icon svg { width: 28px; height: 28px; }
+    .why-card h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .why-card p { font-size: 0.95rem; color: #666; line-height: 1.65; }
   </style>
 </head>
 <body>
@@ -516,6 +551,37 @@
           <div class="avatar">JB</div>
           <div><div class="author-name">Jan B.</div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="inner text-center">
+    <h2 class="section-title">Why Families Trust <span>Elite Automotive</span></h2>
+    <div class="rule center"></div>
+    <p class="intro">Three things that haven't changed in 40 years of business.</p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3>No Upselling</h3>
+        <p>We only fix what actually needs fixing. If it's not broken, we'll tell you. Your trust matters more than a bigger invoice.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Always Booked</h3>
+        <p>Word spreads fast when a mechanic is the real deal. Satisfied customers keep coming back — and sending their friends.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Community Roots</h3>
+        <p>We're not a chain. We're your neighbors on Russell Ave, and we've been serving Fort Wayne families for over four decades.</p>
       </div>
     </div>
   </div>
