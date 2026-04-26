@@ -316,6 +316,55 @@
       margin-bottom: 5px;
     }
     .svc-card p { font-size: 0.87rem; color: #666; line-height: 1.5; }
+
+    /* === TESTIMONIALS === */
+    #testimonials { background: var(--navy); }
+    #testimonials .section-title { color: var(--white); }
+    #testimonials .section-title span { color: #e8a09a; }
+    #testimonials .intro { color: rgba(255,255,255,0.6); }
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .testi-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 30px 24px;
+      position: relative;
+    }
+    .testi-card::before {
+      content: '\201C';
+      position: absolute;
+      top: 14px; left: 20px;
+      font-size: 3.8rem;
+      line-height: 1;
+      color: var(--red);
+      font-family: Georgia, serif;
+      opacity: 0.65;
+    }
+    .testi-text {
+      font-size: 0.97rem;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.75;
+      font-style: italic;
+      margin-top: 26px;
+      margin-bottom: 22px;
+    }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: var(--red);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.95rem; font-weight: 700;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+    .author-name { font-weight: 600; color: var(--white); font-size: 0.93rem; }
+    .stars { color: #f1c40f; font-size: 0.82rem; letter-spacing: 2px; }
   </style>
 </head>
 <body>
@@ -436,6 +485,37 @@
       <div class="svc-card">
         <svg class="svc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
         <div><h3>Full Vehicle Inspections</h3><p>Buying used or want peace of mind? We'll give it a thorough look.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="inner text-center">
+    <h2 class="section-title">What Our <span>Customers</span> Say</h2>
+    <div class="rule center"></div>
+    <p class="intro">Don't take our word for it — here's what Fort Wayne families have to say.</p>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p class="testi-text">"Chuck is the greatest mechanic ever! We've been going to him for 25 years. Great price, reliable work."</p>
+        <div class="testi-author">
+          <div class="avatar">NW</div>
+          <div><div class="author-name">Natasha W.</div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <p class="testi-text">"The only place my family has come to for years. Great work — feels like family!"</p>
+        <div class="testi-author">
+          <div class="avatar">NL</div>
+          <div><div class="author-name">Natalie L.</div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <p class="testi-text">"Chuck is an honest mechanic. Prices are fair and he does the work correctly."</p>
+        <div class="testi-author">
+          <div class="avatar">JB</div>
+          <div><div class="author-name">Jan B.</div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
+        </div>
       </div>
     </div>
   </div>
